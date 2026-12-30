@@ -15,9 +15,8 @@
 # Sim independence + multi-MCDU: this FC is one MCDU head. It mirrors a
 # sim-neutral screen (`mcdu1.screen`) and forwards the hardware keyboard back to
 # the sim (`mcdu1.key`); the simulator layer (ToLiss, ProSim, ...) owns every
-# native format quirk. A second F/O MCDU is its OWN FC instance (per-instance
-# `mcdu1.screen -> mcdu2.screen` alias); the keypress path is still single-head
-# (deferred Phase-3 work, see dev_notes/mcdu_generalization_plan.md §"Phase 3").
+# native format quirk. A second F/O MCDU is its OWN FC instance with the
+# aliases `mcdu1.screen -> mcdu2.screen` and `mcdu1.key -> mcdu2.key`.
 
 load("mirror.star", mirror = "LRU")
 
