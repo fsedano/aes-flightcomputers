@@ -21,6 +21,7 @@
   ],
   "script": "logic.star",
   "sim_params": [
-    "mcdu1.screen"
+    "mcdu1.screen",
+    "mcdu1.key"
   ]
 }
